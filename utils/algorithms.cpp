@@ -5,7 +5,7 @@
 #include "algorithms.h"
 
 // helper functions
-
+// 测试一下
 static bool is_in_triangle(const Vec3 &pt, const Vec3 &v1, const Vec3 &v2, const Vec3 &v3, const Vec3 &normal)
 {
     const float s1 = Vec3::dot(Vec3::cross(v2 - v1, pt - v1), normal);
